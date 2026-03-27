@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+    <linearGradient id="brain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="85" fill="url(#bg)"/>
+  <g transform="translate(256,256)">
+    <!-- Brain shape -->
+    <ellipse cx="0" cy="-15" rx="120" ry="105" fill="none" stroke="url(#brain)" stroke-width="16"/>
+    <path d="M-80,-80 Q-105,-25 -95,40 Q-80,95 -25,105 Q25,115 80,95 Q120,55 105,0 Q100,-55 65,-95 Q25,-120 -25,-105 Q-65,-95 -80,-80" fill="none" stroke="url(#brain)" stroke-width="14"/>
+    <!-- Neural connections -->
+    <circle cx="-55" cy="-40" r="14" fill="#8b5cf6"/>
+    <circle cx="40" cy="-55" r="14" fill="#10b981"/>
+    <circle cx="0" cy="25" r="14" fill="#8b5cf6"/>
+    <circle cx="-70" cy="55" r="11" fill="#10b981"/>
+    <circle cx="65" cy="40" r="11" fill="#8b5cf6"/>
+    <line x1="-55" y1="-40" x2="40" y2="-55" stroke="#8b5cf6" stroke-width="5" opacity="0.6"/>
+    <line x1="40" y1="-55" x2="0" y2="25" stroke="#10b981" stroke-width="5" opacity="0.6"/>
+    <line x1="0" y1="25" x2="-70" y2="55" stroke="#8b5cf6" stroke-width="5" opacity="0.6"/>
+    <line x1="0" y1="25" x2="65" y2="40" stroke="#10b981" stroke-width="5" opacity="0.6"/>
+    <line x1="-55" y1="-40" x2="0" y2="25" stroke="#8b5cf6" stroke-width="5" opacity="0.6"/>
+    <!-- More connections -->
+    <circle cx="-30" cy="70" r="8" fill="#10b981"/>
+    <circle cx="50" cy="75" r="8" fill="#8b5cf6"/>
+    <line x1="0" y1="25" x2="-30" y2="70" stroke="#10b981" stroke-width="4" opacity="0.5"/>
+    <line x1="0" y1="25" x2="50" y2="75" stroke="#8b5cf6" stroke-width="4" opacity="0.5"/>
+  </g>
+  <!-- Synapz text -->
+  <text x="256" y="440" text-anchor="middle" font-family="system-ui, sans-serif" font-size="55" font-weight="bold" fill="#e2e8f0">Synapz</text>
+</svg>
