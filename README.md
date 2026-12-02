@@ -74,7 +74,7 @@ Open [http://localhost:3000](http://localhost:3000) to see your application runn
 
 ## 🤖 Powered by Z.ai
 
-This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assistant for:
+This scaffold is optimized for use with [Z.ai](https://cake-sweet.github.io) - your AI assistant for:
 
 - **💻 Code Generation** - Generate components, pages, and features instantly
 - **🎨 UI Development** - Create beautiful interfaces with AI assistance  
@@ -82,7 +82,7 @@ This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assi
 - **📝 Documentation** - Auto-generate comprehensive documentation
 - **🚀 Optimization** - Performance improvements and best practices
 
-Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://chat.z.ai) and experience the future of AI-powered development!
+Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://cake-sweet.github.io) and experience the future of AI-powered development!
 
 ## 📁 Project Structure
 
